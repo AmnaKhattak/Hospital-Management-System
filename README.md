@@ -70,6 +70,6 @@ The system helps manage **patients, doctors, appointments, medical records, depa
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Amna Khattak**
 
 ⭐ If you like this project, don't forget to **star the repository**!
